@@ -1,0 +1,32 @@
+Sebdiviziune1;Str. Mihai Eminescu 23;076543219;Ana Popescu;45000.0;IT;consultanță IT;1200.0;2023-08-15;950.0
+Sebdiviziune3;Bd. Unirii 12;072211223;Ion Ionescu;25000.0;Resurse Umane;recrutare;1500.0;2023-06-30;1200.0
+Sebdiviziune4;Calea Victoriei 54;069876543;Maria Vasilescu;18000.0;Financiar;audit financiar;1000.0;2023-07-25;800.0
+Sebdiviziune5;Bd. Decebal 87;076554433;George Popa;36000.0;Marketing;strategie de marketing;1400.0;2023-09-05;1100.0
+Sebdiviziune6;Str. Aviatorilor 76;071234567;Elena Andreescu;28000.0;Juridic;consultanță juridică;1600.0;2023-07-18;1300.0
+Sebdiviziune7;Bd. Aurel Vlaicu 32;068765432;Alexandru Irimia;32000.0;Comunicare;relații publice;900.0;2023-08-10;700.0
+Sebdiviziune8;Str. Nicolae Titulescu 9;077777777;Andreea Popescu;40000.0;Educație;consultanță educațională;1100.0;2023-07-30;850.0
+Sebdiviziune9;Calea Dorobanților 18;079999999;Victor Marinescu;38000.0;IT;dezvoltare software;1300.0;2023-09-02;1050.0
+Sebdiviziune10;Bd. Decebal 33;076543210;Ana Maria Ionescu;42000.0;Resurse Umane;formare profesională;1500.0;2023-08-20;1200.0
+Sebdiviziune11;Str. Vasile Alecsandri 5;072222222;Mihai Georgescu;31000.0;Financiar;consultanță fiscală;1000.0;2023-07-15;800.0
+Sebdiviziune12;Calea Plevnei 67;078888888;Simona Dumitrescu;29000.0;Marketing;research de piață;1200.0;2023-09-10;950.0
+Sebdiviziune13;Str. Fabrica de Glucoză 21;065432109;Adrian Ilie;26000.0;Juridic;consultanță comercială;1300.0;2023-07-22;1050.0
+Sebdiviziune14;Bd. Libertății 7;079876543;Laura Pop;34000.0;Comunicare;branding;900.0;2023-08-05;700.0
+Sebdiviziune15;Str. Traian 11;073333333;Andrei Ionescu;38000.0;Educație;dezvoltare personală;1100.0;2023-09-15;850.0
+Sebdiviziune16;Bd. Unirii 55;076543210;Elena Costache;30000.0;IT;infrastructură IT;1300.0;2023-08-25;1050.0
+Sebdiviziune17;Str. Polonă 8;072222222;Paul Ionescu;27000.0;Resurse Umane;management resurse umane;1500.0;2023-07-10;1200.0
+Sebdiviziune18;Calea Victoriei 99;078888888;Maria Vasile;31000.0;Financiar;consultanță contabilă;1000.0;2023-09-05;800.0
+Sebdiviziune19;Str. Aviatorilor 33;065432109;Alexandra Popescu;35000.0;Marketing;campanii publicitare;1200.0;2023-07-20;950.0
+Sebdiviziune20;Bd. Decebal 21;069876543;Ioan Georgescu;40000.0;Juridic;consultanță legislativă;1400.0;2023-09-10;1100.0
+Sebdiviziune21;Str. Mihai Viteazu 76;077777777;Andreea Ionescu;29000.0;Comunicare;comunicare internă;1600.0;2023-07-30;1300.0
+Sebdiviziune22;Bd. Aurel Vlaicu 11;065432109;Gabriel Popa;33000.0;Educație;instruire angajați;900.0;2023-08-15;700.0
+Sebdiviziune23;Str. Nicolae Bălcescu 4;076543210;Cristina Marinescu;39000.0;IT;consultanță securitate cibernetică;1100.0;2023-07-30;850.0
+Sebdiviziune24;Calea Dorobanților 7;072222222;Mihai Ionescu;37000.0;Resurse Umane;recrutare specialiști;1300.0;2023-09-20;1050.0
+Sebdiviziune25;Str. Decebal 67;069876543;Ana Maria Georgescu;31000.0;Financiar;evaluare financiară;1500.0;2023-08-05;1200.0
+Sebdiviziune26;Bd. Libertății 3;076543210;Andrei Pop;28000.0;Marketing;consultanță branding;1000.0;2023-07-18;800.0
+Sebdiviziune27;Str. Traian 21;072222222;Diana Ionescu;36000.0;Juridic;consultanță în litigii;1200.0;2023-09-05;950.0
+Sebdiviziune28;Bd. Unirii 76;079999999;Răzvan Popescu;32000.0;Comunicare;comunicare externă;1400.0;2023-07-25;1100.0
+Sebdiviziune29;Str. Polonă 12;071234567;Elena Georgescu;30000.0;Educație;dezvoltare profesională;1600.0;2023-09-10;1300.0
+Sebdiviziune30;Calea Victoriei 44;078888888;Victor Popa;34000.0;IT;servicii cloud;900.0;2023-08-10;700.0
+Sebdiviziune31;Str. Aviatorilor 11;065432109;Andreea Ionescu;41000.0;Resurse Umane;consultanță HR;1100.0;2023-07-30;850.0
+Subdiviziune2;Grenoble 143/8;098765432;Gavriliuc Vlada;9876.0;Transport;benzina;700.0;2021-09-12;560.0
+Subdiviziune49;Grenoble 143/8;098765432;Gavriliuc Vlada;9876.0;Transport;benzina;700.0;2021-09-12;150.0
